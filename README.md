@@ -66,6 +66,7 @@
 - [Rust RFCs](https://github.com/rust-lang/rfcs) - Rust language design decisions captured as RFCs — one of the best public RFC processes.
 - [Next.js RFCs](https://github.com/vercel/next.js/discussions/categories/rfc) - Vercel's public RFC discussions for Next.js architectural changes and new features.
 - [Flutter Design Docs](https://github.com/flutter/flutter/wiki/Design-Documents) - Flutter's public design document process for major architectural decisions.
+- [archcore-ai/archcore](https://github.com/archcore-ai/archcore) - Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
 
 ## Documentation as Code
 
