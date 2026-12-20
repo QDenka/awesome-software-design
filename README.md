@@ -32,6 +32,7 @@
 - [patchlevel/event-sourcing](https://github.com/patchlevel/event-sourcing) - Modern PHP Event Sourcing library with snapshots, projections, and Doctrine integration.
 - [Event Modeling](https://www.eventmodeling.org/) - Visual method for designing event-driven systems with a timeline of commands, events, and views.
 - [ddd-crew/ddd-starter-modelling-process](https://github.com/ddd-crew/ddd-starter-modelling-process) - Step-by-step DDD modelling process guide from discovery to bounded context design.
+- [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) - Go DDD and Clean Architecture reference project with CQRS, minor-unit Money value objects, sqlc, atomic idempotency, transactional outbox, and a 9-chapter tutorial.
 
 ### Design Patterns
 
