@@ -78,6 +78,7 @@
 - [Terrastruct](https://terrastruct.com/) - Commercial platform for creating interactive architecture diagrams powered by D2.
 - [Structurizr](https://structurizr.com/) - Official C4 tooling by Simon Brown: architecture-as-code via DSL with interactive, zoomable diagrams.
 - [PlantUML](https://plantuml.com/) - Widely-adopted diagrams-as-code tool for UML/C4 and architecture visuals with strong IDE and CI integration.
+- [Archify](https://archify.si) - Open-source (Apache-2.0) interactive and editable architecture diagram skill and local analyzer for AI coding agents, generating validated HTML diagrams, PR diffs, and CI drift checks.
 
 ## Architecture Verification (CI Rules / Fitness Functions)
 
